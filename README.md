@@ -2,6 +2,14 @@
 
 Ứng dụng web chạy độc lập (PWA), dùng được trên điện thoại và máy tính, cài được lên màn hình chính, chạy offline sau lần mở đầu tiên.
 
+## Tính năng vẽ
+
+- **Vẽ:** lướt ngón tay hoặc bút để vẽ tường. Một nét có thể gồm nhiều đoạn, nét quay về điểm đầu sẽ tự khép kín phòng. Tự bám góc vuông, lưới và điểm có sẵn.
+- **Bút:** khi phát hiện bút, ngón tay chỉ cuộn/thu phóng bản vẽ, bút để vẽ. Có thể bật/tắt trong ⚙ → Chế độ bút.
+- **Tẩy:** chạm hoặc lướt qua tường, cửa, cột, thang, chữ để xóa. Có nút Hoàn tác.
+- **Cột** (vuông/tròn), **Thang** (lướt từ chân thang theo hướng đi lên), **Chữ** (ghi chú tên khu vực, có nút chọn nhanh).
+- **3D** khớp với 2D: cùng kích thước tường, cửa, cột, thang; nút "Nhìn từ trên (khớp 2D)". Chữ ghi chú hiện trong 3D; cột và thang được xuất sang SketchUp.
+
 ## Đưa lên GitHub để có link
 
 1. Vào github.com → **New repository** (ví dụ tên `do-mat-bang`), chọn **Public**.
@@ -24,4 +32,4 @@ Trong chế độ 3D, bấm **.DAE** (khuyên dùng), **.DXF** hoặc **.OBJ**. 
 
 Mặc định thư viện 3D (three.js r128) tải từ cdnjs và được lưu đệm. Nếu muốn tự chủ, tải file `three.min.js` bản r128 và đặt cạnh `index.html`; ứng dụng sẽ ưu tiên dùng file này.
 
-Khi sửa mã và đưa lên lại, đổi `V="ishum-do-v1"` trong `sw.js` thành `v3` để điện thoại cập nhật bản mới.
+Khi sửa mã và đưa lên lại, đổi `V="ishum-do-v1"` trong `sw.js` thành `v4` để điện thoại cập nhật bản mới.
