@@ -10,6 +10,14 @@
 - **Cột** (vuông/tròn), **Thang** (lướt từ chân thang theo hướng đi lên), **Chữ** (ghi chú tên khu vực, có nút chọn nhanh).
 - **3D** khớp với 2D: cùng kích thước tường, cửa, cột, thang; nút "Nhìn từ trên (khớp 2D)". Chữ ghi chú hiện trong 3D; cột và thang được xuất sang SketchUp.
 
+## Bản cập nhật mới
+
+- **Sửa số đo:** chạm vào con số kích thước trên tường, nhập số thật đã đo rồi Enter. Hình chữ nhật vẫn giữ là hình chữ nhật.
+- **Nét tay tự thẳng:** lướt tay hoặc bút vẽ nháp, khi thả tay sẽ tự nhận dạng thành đường thẳng, vuông góc, 45°, tự khép kín.
+- **Cột bắt chuẩn:** chạm gần góc phòng thì cột nằm sát vào góc trong; chạm gần tường thì cột dán sát mặt tường.
+- **Tổng kết:** nút "Tạo model 3D" và "Xuất PDF" (chọn khổ A4/A3/A2/A1, hướng giấy; tự chọn tỉ lệ chuẩn 1:20, 1:50, 1:100... để bản vẽ vừa khổ giấy, có khung tên).
+- **3D kiểu SketchUp:** nền trắng, mặt xám nhạt, viền đen.
+
 ## Đưa lên GitHub để có link
 
 1. Vào github.com → **New repository** (ví dụ tên `do-mat-bang`), chọn **Public**.
@@ -32,4 +40,4 @@ Trong chế độ 3D, bấm **.DAE** (khuyên dùng), **.DXF** hoặc **.OBJ**. 
 
 Mặc định thư viện 3D (three.js r128) tải từ cdnjs và được lưu đệm. Nếu muốn tự chủ, tải file `three.min.js` bản r128 và đặt cạnh `index.html`; ứng dụng sẽ ưu tiên dùng file này.
 
-Khi sửa mã và đưa lên lại, đổi `V="ishum-do-v1"` trong `sw.js` thành `v4` để điện thoại cập nhật bản mới.
+Khi sửa mã và đưa lên lại, đổi `V="ishum-do-v1"` trong `sw.js` thành `v5` để điện thoại cập nhật bản mới.
