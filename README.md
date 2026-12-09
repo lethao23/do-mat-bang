@@ -10,7 +10,15 @@
 - **Cột** (vuông/tròn), **Thang** (lướt từ chân thang theo hướng đi lên), **Chữ** (ghi chú tên khu vực, có nút chọn nhanh).
 - **3D** khớp với 2D: cùng kích thước tường, cửa, cột, thang; nút "Nhìn từ trên (khớp 2D)". Chữ ghi chú hiện trong 3D; cột và thang được xuất sang SketchUp.
 
-## Bản cập nhật mới
+## Bản cập nhật mới (v5)
+
+- **Thu gọn bảng:** mọi bảng có nút mũi tên ở góc phải để ẩn đi xem bản vẽ/model; bấm "Hiện bảng" để mở lại. Trong 3D, chạm vào model là bảng tự thu gọn.
+- **Cột:** hiện kích thước ngay cạnh cột (300×300), tự trừ vào chiều dài tường và diện tích sàn. Cột đặt sát góc/tường theo mặt trong của tường và đi theo khi sửa số đo tường.
+- **Nền trắng, không ô vuông;** có thước tỉ lệ ở góc trên trái.
+- **Vẽ:** hai chế độ, "Nét tay" (lướt để vẽ, tự nắn thẳng) và "Chấm 2 điểm" (chạm 2 điểm rồi nhập Dài và Góc cho chuẩn). Nút "Bám thẳng" Bật/Tắt để vẽ đường nghiêng tự do. Bắt điểm chuẩn vào đỉnh có sẵn và thẳng hàng với đỉnh khác.
+- **Trang bản vẽ:** nút "+ Trang mới" để thêm trang (ví dụ tầng 2); xuất PDF được tất cả trang.
+
+## Bản cập nhật trước
 
 - **Sửa số đo:** chạm vào con số kích thước trên tường, nhập số thật đã đo rồi Enter. Hình chữ nhật vẫn giữ là hình chữ nhật.
 - **Nét tay tự thẳng:** lướt tay hoặc bút vẽ nháp, khi thả tay sẽ tự nhận dạng thành đường thẳng, vuông góc, 45°, tự khép kín.
@@ -40,4 +48,4 @@ Trong chế độ 3D, bấm **.DAE** (khuyên dùng), **.DXF** hoặc **.OBJ**. 
 
 Mặc định thư viện 3D (three.js r128) tải từ cdnjs và được lưu đệm. Nếu muốn tự chủ, tải file `three.min.js` bản r128 và đặt cạnh `index.html`; ứng dụng sẽ ưu tiên dùng file này.
 
-Khi sửa mã và đưa lên lại, đổi `V="ishum-do-v1"` trong `sw.js` thành `v5` để điện thoại cập nhật bản mới.
+Khi sửa mã và đưa lên lại, đổi `V="ishum-do-v1"` trong `sw.js` thành `v6` để điện thoại cập nhật bản mới.
