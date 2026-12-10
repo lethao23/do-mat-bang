@@ -10,7 +10,15 @@
 - **Cột** (vuông/tròn), **Thang** (lướt từ chân thang theo hướng đi lên), **Chữ** (ghi chú tên khu vực, có nút chọn nhanh).
 - **3D** khớp với 2D: cùng kích thước tường, cửa, cột, thang; nút "Nhìn từ trên (khớp 2D)". Chữ ghi chú hiện trong 3D; cột và thang được xuất sang SketchUp.
 
-## Bản cập nhật mới (v5)
+## Bản cập nhật mới (v6)
+
+- **Bản vẽ theo chuẩn thi công:** chuỗi kích thước có vạch xiên và đường gióng (từng đoạn tường, cửa, cột, và tổng); cửa đi có khung, cánh cửa và cung mở, cửa sổ ký hiệu 4 nét; cột tô đặc; ký hiệu D1, S1, C1 và bảng thống kê. PDF in tường xám nhạt viền đen, tỉ lệ chuẩn 1:10, 1:20, 1:25, 1:50, 1:100, 1:200...
+- **Chạm vào bất kỳ con số nào** (kích thước tường, đoạn cách cửa, bề rộng cửa, cột, số bậc thang) để sửa; ô nhập tự được chọn sẵn. Chạm ra ngoài thì bảng tự ẩn.
+- **Cửa:** chọn nhanh kích thước chuẩn, chỉnh "Cách trước/Cách sau", đổi bản lề, đổi chiều mở.
+- **Cầu thang:** kiểu Thẳng hoặc Chữ U; tự tính số bậc theo cao tầng; hiện "LÊN", số bậc, bậc cao × bậc rộng và cảnh báo khi không đạt chuẩn (bậc cao 150–190, rộng 240–320).
+- **Khác:** nút Làm lại (Redo), phím Delete / Ctrl+Z / Ctrl+Y / Esc trên máy tính, chọn nhanh độ dày tường 100/110/150/200/220/300.
+
+## Bản cập nhật trước (v5)
 
 - **Thu gọn bảng:** mọi bảng có nút mũi tên ở góc phải để ẩn đi xem bản vẽ/model; bấm "Hiện bảng" để mở lại. Trong 3D, chạm vào model là bảng tự thu gọn.
 - **Cột:** hiện kích thước ngay cạnh cột (300×300), tự trừ vào chiều dài tường và diện tích sàn. Cột đặt sát góc/tường theo mặt trong của tường và đi theo khi sửa số đo tường.
@@ -48,4 +56,4 @@ Trong chế độ 3D, bấm **.DAE** (khuyên dùng), **.DXF** hoặc **.OBJ**. 
 
 Mặc định thư viện 3D (three.js r128) tải từ cdnjs và được lưu đệm. Nếu muốn tự chủ, tải file `three.min.js` bản r128 và đặt cạnh `index.html`; ứng dụng sẽ ưu tiên dùng file này.
 
-Khi sửa mã và đưa lên lại, đổi `V="ishum-do-v1"` trong `sw.js` thành `v6` để điện thoại cập nhật bản mới.
+Khi sửa mã và đưa lên lại, đổi `V="ishum-do-v1"` trong `sw.js` thành `v7` để điện thoại cập nhật bản mới.
